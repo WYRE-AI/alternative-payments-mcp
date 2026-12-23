@@ -2,6 +2,7 @@
 
 ### Security
 
+* Pin Docker base image to `node:26.15.1-alpine` for both builder and production stages (CVE-2026-143945, WYREAI-2368).
 * Published GHCR container images are now signed keyless with Sigstore Cosign by digest on release (reusable release workflow `4c8ca03`); see README for `cosign verify` instructions.
 
 ## [1.0.5](https://github.com/WYRE-AI/alternative-payments-mcp/compare/v1.0.4...v1.0.5) (2026-07-29)
